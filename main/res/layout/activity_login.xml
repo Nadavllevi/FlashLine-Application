@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginActivity">
+
+    <ImageView
+        android:id="@+id/WallLog"
+        android:layout_width="768dp"
+        android:layout_height="1177dp"
+        android:layout_marginTop="-215dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@raw/wallpaper"
+        tools:layout_editor_absoluteX="-213dp" />
+
+    <TextView
+        android:id="@+id/tvLog"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:text="LOGIN"
+        android:textColor="#FDFDFD"
+        android:textSize="48sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.107" />
+
+    <EditText
+        android:id="@+id/etLogEmail"
+        android:layout_width="301dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="172dp"
+        android:ems="10"
+        android:hint="Enter Email"
+        android:inputType="textEmailAddress"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvLog" />
+
+    <EditText
+        android:id="@+id/etLogPass"
+        android:layout_width="304dp"
+        android:layout_height="63dp"
+        android:layout_marginTop="44dp"
+        android:ems="10"
+        android:hint="Enter Password"
+        android:inputType="textPassword"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.495"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etLogEmail"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <Button
+        android:id="@+id/LoginSubmit"
+        android:layout_width="250dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="92dp"
+        android:onClick="submitLogIn"
+        android:text="LOGIN"
+        android:textColorLink="#F10A0A"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etLogPass"
+        app:rippleColor="#FFFDFD" />
+
+    <TextView
+        android:id="@+id/tvLogToReg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="Doesn't have an account?"
+        android:textColor="#AEACAC"
+        app:layout_constraintEnd_toStartOf="@+id/toReg"
+        app:layout_constraintHorizontal_bias="0.918"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etLogPass" />
+
+    <Button
+        android:id="@+id/toReg"
+        android:layout_width="88dp"
+        android:layout_height="34dp"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="40dp"
+        android:onClick="toRegister"
+        android:text="Register"
+        android:textSize="8sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.786"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/etLogPass" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
